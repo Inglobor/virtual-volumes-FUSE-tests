@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<RootNamespace>WW.VV.Wrappers.Fuse_VV</RootNamespace>
+		<AssemblyName>WW.VV.$(MSBuildProjectName)</AssemblyName>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.13" />
+		<PackageReference Include="VirtualVolumes.Adapters.FUSE" Version="0.10.0-3" />
+
+		<PackageReference Include="VirtualVolumes.Testing" Version="0.10.0-beta.227" />
+	</ItemGroup>
+</Project>

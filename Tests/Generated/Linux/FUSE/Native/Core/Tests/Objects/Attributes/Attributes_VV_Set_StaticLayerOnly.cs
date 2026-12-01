@@ -1,0 +1,62 @@
+namespace WW.VV.Tests.Generated.Linux.FUSE.Native.Core.Tests.Objects.Attributes
+{
+	[Microsoft.VisualStudio.TestTools.UnitTesting.TestClass]
+	public class Attributes_VV_Set_StaticLayerOnly: WW.VV.Tests.Common.TestCaseBase
+	{
+		[System.Runtime.Versioning.SupportedOSPlatform("linux")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Set attributes on existing static file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Linux/FUSE/Native/Core/Tests/Objects/Attributes/Attributes_VV_Set_StaticLayerOnly/Wrappers_VV_Factory_CreateWrapper_VV_Static_ABC")]
+		public void Wrappers_VV_Factory_CreateWrapper_VV_Static_ABC()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.Fuse_VV.Fuse_VVFileSystemWrapper.Create(global::WW.VV.Wrappers.VV.Factory.CreateWrapper_VV_Static_ABC(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Attributes.Attributes_VV_Set_StaticLayerOnly, () => global::WW.VV.Wrappers.POSIX.PosixFileSystemWrapper.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("linux")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Set attributes on existing static file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Linux/FUSE/Native/Core/Tests/Objects/Attributes/Attributes_VV_Set_StaticLayerOnly/Layers_LocalMirror_Tests_Setups_CreateWrapper_VV_Static_ABC_1")]
+		public void Layers_LocalMirror_Tests_Setups_CreateWrapper_VV_Static_ABC_1()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.Fuse_VV.Fuse_VVFileSystemWrapper.Create(global::WW.VV.Layers.LocalMirror.Tests.Setups.CreateWrapper_VV_Static_ABC_1(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Attributes.Attributes_VV_Set_StaticLayerOnly, () => global::WW.VV.Wrappers.POSIX.PosixFileSystemWrapper.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("linux")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Set attributes on existing static file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Linux/FUSE/Native/Core/Tests/Objects/Attributes/Attributes_VV_Set_StaticLayerOnly/Layers_LocalMirror_Tests_Setups_CreateWrapper_VV_Static_ABC_2")]
+		public void Layers_LocalMirror_Tests_Setups_CreateWrapper_VV_Static_ABC_2()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.Fuse_VV.Fuse_VVFileSystemWrapper.Create(global::WW.VV.Layers.LocalMirror.Tests.Setups.CreateWrapper_VV_Static_ABC_2(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Attributes.Attributes_VV_Set_StaticLayerOnly, () => global::WW.VV.Wrappers.POSIX.PosixFileSystemWrapper.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("linux")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Set attributes on existing static file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Linux/FUSE/Native/Core/Tests/Objects/Attributes/Attributes_VV_Set_StaticLayerOnly/Layers_PerforceMirror_Tests_Setups_CreateWrapper_VV_Static_ABC_1")]
+		public void Layers_PerforceMirror_Tests_Setups_CreateWrapper_VV_Static_ABC_1()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.Fuse_VV.Fuse_VVFileSystemWrapper.Create(global::WW.VV.Layers.PerforceMirror.Tests.Setups.CreateWrapper_VV_Static_ABC_1(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Attributes.Attributes_VV_Set_StaticLayerOnly, () => global::WW.VV.Wrappers.POSIX.PosixFileSystemWrapper.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("linux")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Set attributes on existing static file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Linux/FUSE/Native/Core/Tests/Objects/Attributes/Attributes_VV_Set_StaticLayerOnly/Layers_PerforceMirror_Tests_Setups_CreateWrapper_VV_Static_ABC_2")]
+		public void Layers_PerforceMirror_Tests_Setups_CreateWrapper_VV_Static_ABC_2()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.Fuse_VV.Fuse_VVFileSystemWrapper.Create(global::WW.VV.Layers.PerforceMirror.Tests.Setups.CreateWrapper_VV_Static_ABC_2(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Attributes.Attributes_VV_Set_StaticLayerOnly, () => global::WW.VV.Wrappers.POSIX.PosixFileSystemWrapper.Construct(wrapper));
+			}
+		}
+	}
+}
